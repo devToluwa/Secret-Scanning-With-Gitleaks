@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: gitleaks
+        name: Gitleaks Secret Scan
+        entry: ./gitleaks-bin/gitleaks.exe protect --staged --verbose --no-banner
+        language: system
+        pass_filenames: false
