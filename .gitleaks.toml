@@ -1,0 +1,11 @@
+title = "Gitleaks config for secret-scanning-gitleaks project"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allowlisted files and patterns"
+paths = [
+  '''screenshots/.*''',
+  '''README\.md''',
+]
